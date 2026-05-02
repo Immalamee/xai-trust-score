@@ -1,0 +1,167 @@
+{
+  "gradcam": {
+    "count": 3,
+    "deletion_auc": {
+      "mean": 0.21,
+      "std": 0.02
+    },
+    "insertion_auc": {
+      "mean": 0.65,
+      "std": 0.05
+    },
+    "morf_auc": {
+      "mean": 0.24,
+      "std": 0.02
+    },
+    "lerf_auc": {
+      "mean": 0.46,
+      "std": 0.03
+    },
+    "morf_lerf_gap": {
+      "mean": 0.22,
+      "std": 0.02
+    },
+    "infidelity": {
+      "mean": 1.8,
+      "std": 0.3
+    },
+    "sparsity": {
+      "mean": 0.14,
+      "std": 0.02
+    },
+    "robustness_score": {
+      "mean": 0.72,
+      "std": 0.04
+    },
+    "prediction_class_stability": {
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "prediction_conf_delta_mean": {
+      "mean": 0.03,
+      "std": 0.01
+    },
+    "robust_corr_mean": {
+      "mean": 0.74,
+      "std": 0.06
+    },
+    "robust_topk_iou_mean": {
+      "mean": 0.55,
+      "std": 0.05
+    },
+    "latency_s": {
+      "mean": 0.04,
+      "std": 0.01
+    },
+    "heat_valid": {
+      "mean": 1.0,
+      "std": 0.0
+    }
+  },
+  "ig": {
+    "count": 3,
+    "deletion_auc": {
+      "mean": 0.18,
+      "std": 0.01
+    },
+    "insertion_auc": {
+      "mean": 0.7,
+      "std": 0.04
+    },
+    "morf_auc": {
+      "mean": 0.22,
+      "std": 0.02
+    },
+    "lerf_auc": {
+      "mean": 0.5,
+      "std": 0.03
+    },
+    "morf_lerf_gap": {
+      "mean": 0.28,
+      "std": 0.02
+    },
+    "infidelity": {
+      "mean": 1.5,
+      "std": 0.2
+    },
+    "sparsity": {
+      "mean": 0.18,
+      "std": 0.03
+    },
+    "robustness_score": {
+      "mean": 0.78,
+      "std": 0.05
+    },
+    "prediction_class_stability": {
+      "mean": 1.0,
+      "std": 0.0
+    },
+    "prediction_conf_delta_mean": {
+      "mean": 0.02,
+      "std": 0.01
+    },
+    "robust_corr_mean": {
+      "mean": 0.8,
+      "std": 0.04
+    },
+    "robust_topk_iou_mean": {
+      "mean": 0.61,
+      "std": 0.04
+    },
+    "latency_s": {
+      "mean": 0.15,
+      "std": 0.02
+    },
+    "heat_valid": {
+      "mean": 1.0,
+      "std": 0.0
+    }
+  },
+  "lime": {
+    "count": 3,
+    "deletion_auc": {
+      "mean": 0.26,
+      "std": 0.03
+    },
+    "insertion_auc": {
+      "mean": 0.57,
+      "std": 0.05
+    },
+    "infidelity": {
+      "mean": 2.4,
+      "std": 0.5
+    },
+    "sparsity": {
+      "mean": 0.1,
+      "std": 0.02
+    },
+    "robustness_score": {
+      "mean": 0.62,
+      "std": 0.07
+    },
+    "prediction_class_stability": {
+      "mean": 0.95,
+      "std": 0.05
+    },
+    "prediction_conf_delta_mean": {
+      "mean": 0.05,
+      "std": 0.02
+    },
+    "robust_corr_mean": {
+      "mean": 0.58,
+      "std": 0.08
+    },
+    "robust_topk_iou_mean": {
+      "mean": 0.42,
+      "std": 0.07
+    },
+    "latency_s": {
+      "mean": 1.2,
+      "std": 0.2
+    },
+    "heat_valid": {
+      "mean": 1.0,
+      "std": 0.0
+    }
+  }
+}
